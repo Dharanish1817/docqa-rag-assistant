@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+langchain-text-splitters
+langchain-community
+langchain-openai
+faiss-cpu
+pytest
