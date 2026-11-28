@@ -1,1 +1,2 @@
-# docqa-rag-assistant
+# DocQA RAG Assistant
+Install requirements, set OPENAI_API_KEY, run `uvicorn app:app` and open /docs. POST /ingest with documents mapping names to extracted text; POST /ask with question. In-memory FAISS index is replaced on ingestion. Sources include excerpts; citation correctness is not guaranteed. Recall@K helper included. PDF extraction, persistent indexing, curated live evaluation and authentication remain pending. Tests not executed.
