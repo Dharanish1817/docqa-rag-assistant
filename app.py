@@ -22,6 +22,7 @@ def ingest(body:Ingest):
     return {"chunks":len(docs)}
 @app.post("/ask")
 def ask(body:Query):
+    if not body.question.strip(): raise HTTPException(422,"No question")
     if index is None: raise HTTPException(409,"Ingest first")
     docs=index.similarity_search(body.question,k=4)
     context="\n".join(f"[{i+1}] {d.page_content}" for i,d in enumerate(docs))
